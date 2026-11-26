@@ -1,5 +1,5 @@
 // All homepage copy, products and links live here.
-// Copy is the client's own (getvermontsbest.com) unless marked NEW.
+// Copy is the client’s own (getvermontsbest.com) unless marked NEW.
 // Rule: no em dashes or en dashes anywhere (enforced by tests/copy.test.ts).
 
 export const STORE = "https://getvermontsbest.com";
@@ -55,14 +55,14 @@ export const HERO = {
 };
 
 export const STATEMENT = {
-  title: "One jar. That's it.",
+  title: "One jar. That’s it.",
   body: "No shine. No scent. No nonsense.",
   support:
-    "A grass-fed tallow formula that works with your skin's own oils. Simple, pure, effective, and made in the USA.",
+    "A grass-fed tallow formula that works with your skin’s own oils. Simple, pure, effective, and made in the USA.",
 };
 
 export const REASONS = [
-  { title: "Mimics your skin's own oils", icon: "drop" },
+  { title: "Mimics your skin’s own oils", icon: "drop" },
   { title: "Vitamins A, D, E & K, naturally", icon: "sun" },
   { title: "No synthetic fragrance", icon: "leaf" },
   { title: "Absorbs fully, no residue", icon: "absorb" },
@@ -84,17 +84,17 @@ export const PROOF = {
 export const USES = [
   { label: "Face", image: "/media/face.webp", alt: "Woman with eyes closed touching her moisturized cheek" },
   { label: "Hands", image: "/media/hands-after.webp", alt: "Soft hand with a dab of tallow moisturizer beside the jar" },
-  { label: "After shaving", image: "/media/jar-stone.webp", alt: "Open jar of Vermont's Best tallow moisturizer on stone" },
+  { label: "After shaving", image: "/media/jar-stone.webp", alt: "Open jar of Vermont’s Best tallow moisturizer on stone" },
   { label: "Sensitive skin", image: "/media/swipe.webp", alt: "Tallow moisturizer being rubbed into the back of a hand" },
 ];
 
 export const FOUNDER = {
-  // Facts from the client's About page.
+  // Facts from the client’s About page.
   timeline: [
     { place: "Boston", text: "International Relations at Boston University. Linebacker on the football team, and rugby." },
     { place: "Manhattan", text: "Investment banking managing director, then founder of James Sherman Krav Maga." },
     { place: "Krav Maga", text: "Training since 2005, instructing since 2007. IKMA certified Israeli Krav Maga instructor." },
-    { place: "Killington", text: "Vermont's Best Health & Tallow Co. Single-source tallow, small batches, honest skin care." },
+    { place: "Killington", text: "Vermont’s Best Health & Tallow Co. Single-source tallow, small batches, honest skin care." },
   ],
   pull: "Are you sick and tired of what ails you?",
 };

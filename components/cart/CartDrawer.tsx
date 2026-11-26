@@ -58,8 +58,8 @@ export function CartDrawer() {
         role="dialog"
         aria-modal="true"
         aria-labelledby="cart-title"
-        className={`absolute right-0 top-0 flex h-full w-full max-w-[26rem] flex-col bg-cream shadow-[-20px_0_60px_rgba(18,41,31,0.18)] transition-transform duration-700 ease-[cubic-bezier(.22,1,.36,1)] ${
-          isOpen ? "translate-x-0" : "translate-x-full"
+        className={`absolute right-0 top-0 flex h-full w-full max-w-[26rem] flex-col bg-cream transition-[transform,box-shadow] duration-700 ease-[cubic-bezier(.22,1,.36,1)] ${
+          isOpen ? "translate-x-0 shadow-[-20px_0_60px_rgba(18,41,31,0.18)]" : "translate-x-full shadow-none"
         }`}
       >
         <div className="flex items-center justify-between border-b border-pine/10 px-6 py-5">

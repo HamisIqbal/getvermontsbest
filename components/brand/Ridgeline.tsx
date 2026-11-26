@@ -15,7 +15,8 @@ function rng(seed: number) {
 function pine(x: number, y: number, h: number) {
   const w = h * 0.44;
   const p = (dx: number, dy: number) => `${(x + dx * w).toFixed(1)} ${(y - dy * h).toFixed(1)}`;
-  return `M${p(0, 1)}L${p(0.26, 0.64)}L${p(0.13, 0.64)}L${p(0.38, 0.33)}L${p(0.17, 0.33)}L${p(0.5, 0)}L${p(-0.5, 0)}L${p(-0.17, 0.33)}L${p(-0.38, 0.33)}L${p(-0.13, 0.64)}L${p(-0.26, 0.64)}Z`;
+  const skirt = (dx: number) => `${(x + dx * w).toFixed(1)} ${(y + 16).toFixed(1)}`;
+  return `M${p(0, 1)}L${p(0.26, 0.64)}L${p(0.13, 0.64)}L${p(0.38, 0.33)}L${p(0.17, 0.33)}L${p(0.5, 0)}L${skirt(0.5)}L${skirt(-0.5)}L${p(-0.5, 0)}L${p(-0.17, 0.33)}L${p(-0.38, 0.33)}L${p(-0.13, 0.64)}L${p(-0.26, 0.64)}Z`;
 }
 
 /** A row of pines standing on a gently rolling ground line, filled to the bottom. */
